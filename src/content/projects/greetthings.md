@@ -3,7 +3,7 @@ title: "greetthings."
 description: "Animated pop-up cards with your own photo and message inside, saved as a GIF or video."
 pubDate: 2026-12-28
 tags: ["Next.js", "TypeScript", "Cloudflare", "E-commerce"]
-image: "https://greetthings.app/pop-up-photo-card.jpg"
+image: "../../assets/projects/greetthings.webp"
 ---
 
 # greetthings.

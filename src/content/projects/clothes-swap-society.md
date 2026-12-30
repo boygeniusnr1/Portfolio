@@ -3,7 +3,7 @@ title: "Clothes Swap Society"
 description: "A community-driven sustainability platform facilitating circular fashion through token-based event logic."
 pubDate: 2025-03-15
 tags: ["Sustainability", "Community", "Event Management"]
-image: "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?q=80&w=2000&auto=format&fit=crop"
+image: "../../assets/projects/clothes-swap-society.webp"
 ---
 
 # Clothes Swap Society

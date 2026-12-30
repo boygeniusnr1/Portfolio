@@ -3,7 +3,7 @@ title: "Paula Palmer Celebrant"
 description: "A high-performance, elegant celebrant website featuring glassmorphism design and custom magnetic interactions."
 pubDate: 2025-11-28
 tags: ["Astro", "Glassmorphism", "Vercel", "Web3Forms"]
-image: "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=2000&auto=format&fit=crop"
+image: "../../assets/projects/paula-palmer-celebrant.webp"
 ---
 
 # Paula Palmer | Celebrant Website
